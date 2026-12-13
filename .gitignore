@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+*.ppk
+.aws/
+.ssh/
+
+# Database backups
+*.sql
+*.sql.gz
+*.gz
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
